@@ -1,0 +1,9 @@
+# What I did today - The first day of class Kubernetes and i learned about etcd, controller manager, scheduling, Api server and kubernetes version. Thank you bhaiya
+
+
+# 2 hours - i saw 12th day of video Kubernetes and i learned about etcd, controller manager, scheduling, Api server and kubernetes version. Thank you bhaiya
+
+# 30 mins -  I wrote codes in note after that i copied and paste the file.
+
+# 5 mins - I have commented on Kubernetes day -1 video.
+
