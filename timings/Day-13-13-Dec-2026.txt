@@ -1,0 +1,7 @@
+# What I did today - The 2nd day of class Kubernetes and i learned about Aws Eks, create Eks cluster, node group, deployment, ReplicaSet, DaemonSet & statefulSet, It was a great live project and learning exp.
+
+# 3 hours - i saw 13th day of video Kubernetes day -2 and i learned about Aws Eks, create Eks cluster, node group, deployment, ReplicaSet, DaemonSet & statefulSet, It was a great live project and learning exp.
+
+# 30 mins -  I wrote codes in note after that i copied and paste the file.
+
+# 5 mins - I have commented on Kubernetes day - 2 video.
