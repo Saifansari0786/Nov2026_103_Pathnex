@@ -1,0 +1,8 @@
+# What I did today - Today, I learned about the services of AWS like EC2, IAM, S3 and Route 53.
+
+# 2 hours - i saw AWS day 2 Video on Youtube and learn like EC2, IAM, S3 and Route 53.
+
+# 30 mins -  I wrote codes in note after that i copied and paste the file.
+
+# 5 mins - I have commented on Aws day 2 video.
+
