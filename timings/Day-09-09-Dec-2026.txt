@@ -1,0 +1,7 @@
+# What I did today - Today, I learned the AWS services of EKS, Lambda, Auto Scaling, Security tools, database services.
+
+# 2 hours - i saw 9th day of video Aws day - 3 how to use the AWS services of EKS, Lambda, Auto Scaling, Security tools, database services.
+
+# 30 mins -  I wrote codes in note after that i copied and paste the file.
+
+# 5 mins - I have commented on Aws day 3 video.
