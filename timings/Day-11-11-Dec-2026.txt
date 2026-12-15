@@ -1,0 +1,8 @@
+# What I did today - Toady, We learned about Docker like Source Destination and working directory, image, including conatainer, docker compose, network and volume how to manage and run.
+
+# 3 hours - i saw 11th day of video Docker how to use the Docker like Source Destination and working directory, image, including conatainer, docker compose, network and volume how to manage and run.
+
+
+# 30 mins -  I wrote codes in note after that i copied and paste the file.
+
+# 5 mins - I have commented on Docker video.
