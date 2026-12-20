@@ -1,0 +1,10 @@
+# What I did today - This session is very helpful for us because Neeraj Bhaiya explain very well, Helm and Helm Charts! Installing and updates, upgrading, Rollback. Thank you Big Brother.
+
+# 2:20  hours -  we learned about and understandingHelm and Helm Charts! Installing and updates, upgrading, Rollback. Thank you Big Brother.
+
+# 30 mins -  I wrote codes in note after that i copied and paste the file.
+
+# 5 mins - I have commented on Kubernetes Helm Chart  day 5  video.
+
+
+
