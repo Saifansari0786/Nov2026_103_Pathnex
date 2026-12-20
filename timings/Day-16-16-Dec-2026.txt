@@ -1,0 +1,10 @@
+# What I did today - The 3rd day of Kubernetes we learned to create an Eks cluster using terraform with hands on experience and Affinity.
+
+# 3 hours - we learned to create an Eks cluster using terraform with hands on experience and Affinity.
+
+# 30 mins -  I wrote codes in note after that i copied and paste the file.
+
+# 5 mins - I have commented on Kubernetes day 3 video.
+
+
+
