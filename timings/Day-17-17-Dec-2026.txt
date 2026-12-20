@@ -1,0 +1,10 @@
+# What I did today - This class was very interesting because we learned about and understanding EKS Cluster using terraform, troubleshooting on the cluster, the load balancer concept ISTIO service, with Taints & tolerations concepts.
+
+# 3 hours -  we learned about and understanding EKS Cluster using terraform, troubleshooting on the cluster, the load balancer concept ISTIO service, with Taints & tolerations concepts.
+
+# 30 mins -  I wrote codes in note after that i copied and paste the file.
+
+# 5 mins - I have commented on Kubernetes day 4 video.
+
+
+
