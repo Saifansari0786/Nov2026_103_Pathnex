@@ -1,0 +1,8 @@
+# What I did today - In this class we learned about how to connect EKS Cluster and configuring add-ons, kube proxy, Iam permission, Create node group with Ec2 instance.
+
+# 3 hours - i saw Kubernetes day 2 Video on Youtube and learnabout how to connect EKS Cluster and configuring add-ons, kube proxy, Iam permission, Create node group with Ec2 instance.
+
+# 30 mins -  I wrote codes in note after that i copied and paste the file.
+
+# 5 mins - I have commented on Kubernetes day 2 video.
+
