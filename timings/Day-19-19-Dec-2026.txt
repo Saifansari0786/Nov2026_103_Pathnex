@@ -1,0 +1,10 @@
+# What I did today - Today we learned about Kubernetes and ArgoCD Session. Git to Kubernetes auto sync, real-time troubleshooting in action gitops and understand very well.
+
+# 2:20  hours -   we learned about Kubernetes and ArgoCD Session. Git to Kubernetes auto sync, real-time troubleshooting in action gitops and understand very well.
+
+# 30 mins -  I wrote codes in note after that i copied and paste the file.
+
+# 5 mins - I have commented on Kubernetes ArgoCd  day 6  video.
+
+
+
