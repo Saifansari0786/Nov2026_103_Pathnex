@@ -1,0 +1,9 @@
+# What I did today -Today's practical session was very insightful! I learned how to set up the Datadog Agent and integrate it with AWS and EKS for effective infrastructure and application monitoring. We explored dashboards, metrics, logs, monitors, and alert configurations. The session also provided hands-on experience in resolving real-world issues involving IAM permissions, Terraform errors, EKS connectivity, and configuration challenges. Overall, it was an excellent learning experience that enhanced my practical knowledge. Thank you, Neeraj bhaiya, for your valuable guidance and support! 
+
+# 3:20  hours -I learned how to set up the Datadog Agent and integrate it with AWS and EKS for effective infrastructure and application monitoring. We explored dashboards, metrics, logs, monitors, and alert configurations. The session also provided hands-on experience in resolving real-world issues involving IAM permissions, Terraform errors, EKS connectivity, and configuration challenges. Overall, it was an excellent learning experience that enhanced my practical knowledge.
+
+# 30 mins -  I wrote codes in note after that i copied and paste the file.
+
+# 5 mins - I have commented on Prometheus, Grafana, Alertmanager & Kubernetes Monitoring day 24  video.
+
+
