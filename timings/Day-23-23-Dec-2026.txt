@@ -1,0 +1,8 @@
+# What I did today - I learned how to create CI/CD workflows using GitHub Actions, establish secure AWS connectivity through OIDC, and provision EKS infrastructure with Terraform. We also covered GitHub Secrets, environment variables, manual approval processes, security scanning, troubleshooting real-world issues, and application monitoring using Prometheus and Grafana. Thank you, bhaiya, for such an excellent hands-on session and valuable guidance! 
+
+# 3:20  hours - I learned how to create CI/CD workflows using GitHub Actions, establish secure AWS connectivity through OIDC, and provision EKS infrastructure with Terraform. We also covered GitHub Secrets, environment variables, manual approval processes, security scanning, troubleshooting real-world issues, and application monitoring using Prometheus and Grafana.
+
+# 30 mins -  I wrote codes in note after that i copied and paste the file.
+
+# 5 mins - I have commented on CI / CD day 23  video.
+
