@@ -1,0 +1,10 @@
+# What I did today - Today's session was a great hands-on learning experience! I gained practical knowledge of managing multiple EC2 instances with Ansible, creating inventory files and playbooks, and automating web server installations like Nginx and Apache. I also learned about SSH connectivity, Ansible's agentless architecture, idempotency, and troubleshooting common real-time issues. Thank you, bhaiya, for such an informative session! 
+
+# 2:36  hours -I gained practical knowledge of managing multiple EC2 instances with Ansible, creating inventory files and playbooks, and automating web server installations like Nginx and Apache. I also learned about SSH connectivity, Ansible's agentless architecture, idempotency, and troubleshooting common real-time issues. Thank you, bhaiya, for such an informative session! 
+
+# 30 mins -  I wrote codes in note after that i copied and paste the file.
+
+# 5 mins - I have commented on Ansible day 22  video.
+
+
+
