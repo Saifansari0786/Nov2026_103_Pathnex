@@ -1,0 +1,8 @@
+# What I did today - Today's ELK Stack session was really informative! The concepts of Elasticsearch, Logstash, and Kibana were explained in a simple and easy-to-understand way. It helped me understand how centralized logging works and its importance in monitoring and troubleshooting applications. Thank you, Neeraj bhaiya, for such a valuable session.
+
+# 2:30 hours - The concepts of Elasticsearch, Logstash, and Kibana were explained in a simple and easy-to-understand way. It helped me understand how centralized logging works and its importance in monitoring and troubleshooting applications.
+
+# 30 mins -  I wrote codes in note after that i copied and paste the file.
+
+# 5 mins - I have commented on Elasticsearch, Logstash & Kibana day 25  video.
+
