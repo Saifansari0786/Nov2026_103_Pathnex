@@ -1,0 +1,8 @@
+# What I did today - Today’s session helped me understand Terraform basics, including its purpose, working principles, key components, writing infrastructure code using HCL, configuring AWS providers, exploring the Terraform Registry, managing infrastructure through state files, and learning essential Terraform commands. Really informative session! Thank you so much, bhaiya, for your guidance and support! 
+
+# 2:38  hours -   including its purpose, working principles, key components, writing infrastructure code using HCL, configuring AWS providers, exploring the Terraform Registry, managing infrastructure through state files, and learning essential Terraform commands.
+
+# 30 mins -  I wrote codes in note after that i copied and paste the file.
+
+# 5 mins - I have commented on Terraform day 1  video.
+
