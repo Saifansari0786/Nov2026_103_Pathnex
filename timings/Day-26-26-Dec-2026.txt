@@ -1,0 +1,11 @@
+# What I did today - Today's session was very informative and practical, I gained a better understanding of how TLS protects data communication, the role of trusted Certificate Authorities like DigiCert, and the process of creating private keys and CSRs using OpenSSL. The hands-on demonstration of Nginx configuration, HTTPS implementation, and self-signed certificates made everything much clearer. Thank you, bhaiya, for such a valuable learning experience.
+
+# 2:00 hours - how TLS protects data communication, the role of trusted Certificate Authorities like DigiCert, and the process of creating private keys and CSRs using OpenSSL. The hands-on demonstration of Nginx configuration, HTTPS implementation, and self-signed certificates made everything much clearer. Thank you, bhaiya, for such a valuable learning experience.
+
+
+# 30 mins -  I wrote codes in note after that i copied and paste the file.
+
+# 5 mins - I have commented on HTTPS, SSL, TLS Cert, AWS EKS & EC2 | End-to-End Security day 26  video.
+
+
+
