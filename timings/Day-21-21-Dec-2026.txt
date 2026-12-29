@@ -1,0 +1,8 @@
+# What I did today - Today's session was very informative and hands-on! I learned about Terraform initialization, provider configuration, remote backends, state management, state locking, modules, state recovery, lifecycle rules, and infrastructure drift. The practical demonstration of S3 backend configuration, state storage, locking mechanisms, and important Terraform commands made the concepts much easier to understand. Thank you, bhaiya, for another great learning experience! 
+
+# 2:04  hours - I learned about Terraform initialization, provider configuration, remote backends, state management, state locking, modules, state recovery, lifecycle rules, and infrastructure drift. The practical demonstration of S3 backend configuration, state storage, locking mechanisms, and important Terraform commands made the concepts much easier to understand.
+
+# 30 mins -  I wrote codes in note after that i copied and paste the file.
+
+# 5 mins - I have commented on Terraform day 2  video.
+
